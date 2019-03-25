@@ -1,5 +1,3 @@
-# Insolar
-
 Enterprise-ready blockchain platform
 
 ## Overview
