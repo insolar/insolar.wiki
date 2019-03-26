@@ -23,5 +23,5 @@ Port | Protocol | Description
 ## Logs and monitoring
 
 Docker compose starts Kibana and Grafana services for logs and monitoring.
-To see node’s logs open Kibana in a web browser: http://<your server’s IP>:5601/, click “Discover” in the menu.
-To see monitoring dashboard open http://<your server’s IP>:3000/, log in to Grafana (login: admin, password: pass), click “Home” and there open “Insolar node” dashboard.
+To see node’s logs open Kibana in a web browser: `http://<your server’s IP>:5601/`, click “Discover” in the menu.
+To see monitoring dashboard open `http://<your server’s IP>:3000/`, log in to Grafana (login: `admin`, password: `pass`), click “Home” and there open “Insolar node” dashboard.
