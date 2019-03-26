@@ -2,7 +2,7 @@
 
 You must have Docker and Docker Compose installed to run the Insolar node.
 
- * Download insolar-node-v0.8.5.tar.gz
+ * Download `insolar-node-v0.8.x.tar.gz` from the latest release.
  * Unpack it on your server (to /opt/insolar for example).
  * Open docker-compose.yml with a text editor and insert the public IP address of your server in the INSOLARD_TRANSPORT_FIXED_ADDRESS field.
  * Put your cert.json and keys.json (these files should be provided to you by Insolar) to the configs directory.
