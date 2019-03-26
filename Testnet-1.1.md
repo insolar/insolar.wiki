@@ -9,6 +9,11 @@
    * Prove that we can run a network of 50 or more nodes
    * Archive at least 5k TX/s (in number of basic operations, not user operations) per 20 nodes, or over 10k TX/s for a 50 node network
 
+## Setup and run node
+To setup and start your node follow [[this instructions|Setup-and-run-instructions]].
+
+Once your node is up and has joined the network you can run some [[test scenarios|Test-scenarios]].
+
 ## Known issues and limitations
 ### Node maintenance
  * For now, only computational (aka Virtual) nodes are available to external participants. Data storage is provided by Insolar nodes.
