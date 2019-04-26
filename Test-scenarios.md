@@ -67,10 +67,10 @@ $ docker-compose exec insolard       \
         -c 20                        \
         -r 20
 ```
-`-u`: Node API URL.
-`-k`: Path to node’s key pair.
-`-c`: Number of concurrent threads in which requests will be sent.
-`-r`: Number of transfer requests that will be sent in each thread.
+ * `-u`: Node API URL.
+ * `-k`: Path to node’s key pair.
+ * `-c`: Number of concurrent threads in which requests will be sent.
+ * `-r`: Number of transfer requests that will be sent in each thread.
 
 API requester tool runs a scenario in which it creates a number of users with wallets, then transfers some money between these users. On the first occasion, the script does the transfers sequentially, on the second time — concurrently.
 ```
@@ -79,5 +79,5 @@ $ docker-compose exec insolard       \
         -u http://insolard:19191/api \
         -k /etc/insolar/keys.json
 ```
-`-u`: Node API URL.
-`-k`: Path to node’s key pair.
+ * `-u`: Node API URL.
+ * `-k`: Path to node’s key pair.
