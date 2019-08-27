@@ -34,3 +34,5 @@ Concurrently, **Insolar Technologies** aims to provide its customers with end-to
 # Can I launch a network myself using **Insolar Blockchain Platform**?
 
 Since 100% of the source code of **Insolar Blockchain Platform** is made freely available, any non-commercial use of the source code is permitted for any purpose set out by the licensing. This means that individuals are welcome to deploy their own blockchains using **Insolar Blockchain Platform**.
+
+For more information, read the [full version of the FAQ](https://insolar.io/faq?utm_source=Github).
