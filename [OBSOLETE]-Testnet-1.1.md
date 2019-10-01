@@ -1,3 +1,5 @@
+Attention: this documentation is obsolete as TestNet 1.1 is no longer running.
+
 ## Testnet goals
 
  * Functional goals
