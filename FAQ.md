@@ -35,4 +35,14 @@ Concurrently, **Insolar Technologies** aims to provide its customers with end-to
 
 Since 100% of the source code of **Insolar Blockchain Platform** is made freely available, any non-commercial use of the source code is permitted for any purpose set out by the licensing. This means that individuals are welcome to deploy their own blockchains using **Insolar Blockchain Platform**.
 
+# What can I do with the source code available on GitHub under Insolar License?
+
+You are allowed to:
+ * do anything with the source code for non-commercial purposes (such as educational, research or out of mere curiosity) or internal business purposes (i.e. only for internal operations), including making changes to the code and developing new works based on it;
+ * build applications for Insolar Mainnet, which you may provide as a service to others outside your company.
+ 
+You are not allowed to:
+ * use the software to provide any commercial service, including any software-as-a-service, platform-as-a-service, infrastructure-as-a-service or other similar online service, irrespective of whether it competes with our products/services or not, to anyone outside your company;
+ * distribute the source code.
+
 For more information, read the [full version of the FAQ](https://insolar.io/faq?utm_source=Github).
